@@ -87,12 +87,13 @@ A phase spec should cover:
 - Open questions
 
 The spec is not approved until the operator explicitly says it is approved.
+When approved, update the spec metadata to `Status: APPROVED` and fill in the approval fields.
 
 ---
 
 ## Board Creation
 
-Create a board before implementation starts:
+Create a board after the spec is approved and before implementation starts:
 
 ```text
 docs/boards/phase_NN_<slug>.md

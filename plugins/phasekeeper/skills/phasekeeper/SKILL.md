@@ -25,7 +25,7 @@ Use setup mode when the user asks to set up, install, initialize, bootstrap, or 
 Steps:
 
 1. Inspect the target repo for existing `AGENTS.md`, `WORKFLOW.md`, `PROGRESS.md`, `docs/boards/README.md`, and `docs/specs/`.
-2. If the Phasekeeper plugin script is available, run `scripts/init_phasekeeper.py <repo-root>`.
+2. If the Phasekeeper plugin script is available, run the initializer from this plugin package: `<plugin-root>/scripts/init_phasekeeper.py <repo-root>`.
 3. If existing files are present, do not overwrite them unless the user explicitly asks for overwrite behavior.
 4. Report which files were created, skipped, or overwritten.
 5. Tell the user that future sessions should start with the Phasekeeper session start protocol.

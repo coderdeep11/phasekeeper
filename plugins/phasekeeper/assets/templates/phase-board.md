@@ -2,10 +2,12 @@
 
 ## Current Status
 
+Phase state: NOT_STARTED
 Step: 0 of N
 Branch: <branch or main>
 Started: YYYY-MM-DD
 Last session: YYYY-MM-DD
+Last updated: YYYY-MM-DD
 Spec: `docs/specs/phase_NN_<slug>.md`
 
 ---
@@ -22,9 +24,13 @@ From the approved spec. Check off only after verification and commit or explicit
 
 ## Open Question Resolutions
 
+_(No resolved questions yet.)_
+
+When a spec question is resolved, record it here:
+
 | # | Decision | Rationale |
 |---|---|---|
-| Q1 | ... | ... |
+| Q1 | <decision> | <why this is correct> |
 
 ---
 
@@ -42,7 +48,7 @@ Every file this phase creates or modifies. Updated as work happens.
 
 | File | Change | Step |
 |---|---|---|
-| `path/to/file.py:line` | What changed | Step K |
+| `path/to/file.py:line` | <what changed> | Step K |
 
 ---
 
@@ -111,10 +117,10 @@ _(Filled in when phase is complete.)_
 
 ### What shipped vs spec
 
-- Built as specified: ...
-- Deferred: ...
-- Added beyond spec: ...
+- Built as specified: <summary>
+- Deferred: <items or none>
+- Added beyond spec: <items or none>
 
 ### Lessons for downstream phases
 
-- ...
+- <lesson or none>

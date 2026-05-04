@@ -23,3 +23,5 @@ Exactly one phase is active.
 ## Board Template
 
 When starting implementation of a phase, copy `phase-board.template.md` to `phase_NN_<slug>.md` and fill it in.
+
+Create or update the phase spec first from `docs/specs/phase-spec.template.md`. Only create a board after the operator explicitly approves the spec.

@@ -1,5 +1,14 @@
 # Phase NN - <Name> Spec
 
+Status: DRAFT
+Approved by: _(not approved)_
+Approved at: _(not approved)_
+Board: _(not created)_
+
+Do not change `Status` to `APPROVED` until the operator explicitly approves this spec.
+
+---
+
 ## Goal
 
 Describe the single outcome this phase must deliver.
@@ -39,4 +48,4 @@ Describe the single outcome this phase must deliver.
 
 ## Open Questions
 
-- Q1: <question>
+- Q1: <question, owner, and decision needed>

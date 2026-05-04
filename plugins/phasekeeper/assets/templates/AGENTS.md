@@ -21,6 +21,7 @@ Before implementation work:
 7. Wait for operator confirmation before implementation.
 
 If the active board does not exist, read `WORKFLOW.md` and follow the board/spec creation process. Do not infer phase scope from chat alone.
+If the active spec is missing or still marked `DRAFT`, stop in spec mode and get explicit operator approval before creating a board or implementing.
 
 ---
 

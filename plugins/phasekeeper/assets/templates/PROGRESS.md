@@ -23,10 +23,15 @@ _(No accepted phases yet.)_
 
 ## Session Archive
 
-### YYYY-MM-DD - Session 1
+_(No sessions archived yet.)_
 
+Entry format:
+
+```markdown
+### YYYY-MM-DD - Session N
 - Phase: NN - <name>
 - Completed: <summary>
 - Verification: <commands and results>
 - Issues: <ISS-NNN or none>
 - Next: <next step>
+```

@@ -32,6 +32,27 @@ def test_scaffolds_missing_workflow_files(tmp_path: Path) -> None:
     assert "CREATED AGENTS.md" in result.stdout
 
 
+def test_templates_capture_phase_approval_and_real_progress(tmp_path: Path) -> None:
+    result = run_init(tmp_path)
+
+    assert result.returncode == 0, result.stderr
+
+    spec = (tmp_path / "docs" / "specs" / "phase-spec.template.md").read_text(
+        encoding="utf-8"
+    )
+    board = (tmp_path / "docs" / "boards" / "phase-board.template.md").read_text(
+        encoding="utf-8"
+    )
+    progress = (tmp_path / "PROGRESS.md").read_text(encoding="utf-8")
+
+    assert "Status: DRAFT" in spec
+    assert "Approved by:" in spec
+    assert "Phase state:" in board
+    assert "Last updated:" in board
+    assert "No sessions archived yet" in progress
+    assert "### YYYY-MM-DD - Session 1" not in progress
+
+
 def test_refuses_to_overwrite_existing_files_without_force(tmp_path: Path) -> None:
     agents = tmp_path / "AGENTS.md"
     agents.write_text("custom instructions\n", encoding="utf-8")
