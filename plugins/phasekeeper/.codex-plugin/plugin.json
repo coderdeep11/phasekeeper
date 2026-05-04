@@ -1,0 +1,38 @@
+{
+  "name": "phasekeeper",
+  "version": "0.1.0",
+  "description": "Board-first workflow for making Codex phase-aware, auditable, and safe across long-running projects.",
+  "author": {
+    "name": "Deepak Singh"
+  },
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "workflow",
+    "agents",
+    "planning",
+    "handoff",
+    "auditability",
+    "project-management"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Phasekeeper",
+    "shortDescription": "Board-first workflow for long-running Codex projects",
+    "longDescription": "Phasekeeper helps Codex run software projects through active phase boards, approved specs, session start gates, issue tracking, verification logs, progress archives, and clean handoffs.",
+    "developerName": "Deepak Singh",
+    "category": "Coding",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Set up Phasekeeper in this repo",
+      "Start this session with Phasekeeper",
+      "Close this session with Phasekeeper"
+    ],
+    "brandColor": "#2563EB",
+    "screenshots": []
+  }
+}
