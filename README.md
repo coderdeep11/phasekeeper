@@ -25,16 +25,10 @@ The plugin itself lives in `plugins/phasekeeper/`.
 
 From a Codex environment that can install local plugins, add this repository as a local marketplace source.
 
-For local development, keep this repository at:
-
-```text
-/Users/deepaksingh/projects/phasekeeper
-```
-
 Add the local marketplace:
 
 ```bash
-codex plugin marketplace add /Users/deepaksingh/projects/phasekeeper
+codex plugin marketplace add /path/to/phasekeeper
 ```
 
 Then install or enable the `phasekeeper` plugin from Codex's plugin UI. The current Codex CLI exposes marketplace add/remove/upgrade; plugin enablement is handled by the plugin UI/config flow.
@@ -94,7 +88,7 @@ python3 -m pytest tests -q
 Validate the init script manually:
 
 ```bash
-python3 plugins/phasekeeper/scripts/init_phasekeeper.py /tmp/phasekeeper-demo
-python3 plugins/phasekeeper/scripts/init_phasekeeper.py /tmp/phasekeeper-demo
-python3 plugins/phasekeeper/scripts/init_phasekeeper.py /tmp/phasekeeper-demo --force
+python3 plugins/phasekeeper/scripts/init_phasekeeper.py /tmp/phasekeeper-demo-repo
+python3 plugins/phasekeeper/scripts/init_phasekeeper.py /tmp/phasekeeper-demo-repo
+python3 plugins/phasekeeper/scripts/init_phasekeeper.py /tmp/phasekeeper-demo-repo --force
 ```
