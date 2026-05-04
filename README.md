@@ -35,7 +35,7 @@ Clone or check out this repository, then add it as a local Codex marketplace.
 From GitHub after publishing:
 
 ```bash
-git clone https://github.com/<owner>/phasekeeper.git
+git clone https://github.com/coderdeep11/phasekeeper.git
 codex plugin marketplace add /path/to/phasekeeper
 ```
 
@@ -149,6 +149,6 @@ python3 -m json.tool plugins/phasekeeper/.codex-plugin/plugin.json >/dev/null
 Before linking this from a public marketplace or README elsewhere:
 
 - Create the GitHub repository.
-- Replace `<owner>` in examples with the real GitHub owner.
+- Confirm install examples point at the published GitHub owner.
 - Keep local filesystem paths out of committed docs.
 - Run tests and metadata validation.
