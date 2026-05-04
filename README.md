@@ -31,7 +31,13 @@ For local development, keep this repository at:
 /Users/deepaksingh/projects/phasekeeper
 ```
 
-Then install or enable the `phasekeeper` plugin from Codex's plugin UI or CLI flow.
+Add the local marketplace:
+
+```bash
+codex plugin marketplace add /Users/deepaksingh/projects/phasekeeper
+```
+
+Then install or enable the `phasekeeper` plugin from Codex's plugin UI. The current Codex CLI exposes marketplace add/remove/upgrade; plugin enablement is handled by the plugin UI/config flow.
 
 Expected marketplace entry:
 
